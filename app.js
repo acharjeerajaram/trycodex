@@ -6,6 +6,8 @@ const restaurants = [
     cost: "₹400 for one",
     time: "28 min",
     rating: "4.4",
+    image:
+      "https://images.unsplash.com/photo-1563379091339-03246963d96c?auto=format&fit=crop&w=1200&q=80",
   },
   {
     name: "Trattoria Roma",
@@ -14,6 +16,8 @@ const restaurants = [
     cost: "₹550 for one",
     time: "34 min",
     rating: "4.2",
+    image:
+      "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=80",
   },
   {
     name: "Wok Express",
@@ -22,6 +26,8 @@ const restaurants = [
     cost: "₹300 for one",
     time: "24 min",
     rating: "4.1",
+    image:
+      "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1200&q=80",
   },
   {
     name: "Sweet Cravings",
@@ -30,6 +36,8 @@ const restaurants = [
     cost: "₹250 for one",
     time: "21 min",
     rating: "4.5",
+    image:
+      "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=1200&q=80",
   },
   {
     name: "Tandoori Tales",
@@ -38,6 +46,8 @@ const restaurants = [
     cost: "₹380 for one",
     time: "31 min",
     rating: "4.3",
+    image:
+      "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=1200&q=80",
   },
   {
     name: "Dragon Bowl",
@@ -46,6 +56,8 @@ const restaurants = [
     cost: "₹320 for one",
     time: "26 min",
     rating: "4.0",
+    image:
+      "https://images.unsplash.com/photo-1548943487-a2e4f4ff1b84?auto=format&fit=crop&w=1200&q=80",
   },
 ];
 
@@ -66,7 +78,7 @@ function renderCards(items) {
     const card = document.createElement("article");
     card.className = "restaurant-card";
     card.innerHTML = `
-      <div class="image-placeholder" aria-hidden="true"></div>
+      <img class="food-image" src="${restaurant.image}" alt="${restaurant.name} food" loading="lazy" />
       <div class="card-content">
         <div class="top-row">
           <h3>${restaurant.name}</h3>
@@ -91,8 +103,7 @@ function getFilteredRestaurants() {
   const term = searchInput.value.trim().toLowerCase();
 
   return restaurants.filter((restaurant) => {
-    const cuisineMatch =
-      activeFilter === "all" || restaurant.cuisine === activeFilter;
+    const cuisineMatch = activeFilter === "all" || restaurant.cuisine === activeFilter;
     const searchMatch =
       !term ||
       restaurant.name.toLowerCase().includes(term) ||
