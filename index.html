@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zomato Clone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <h1 class="brand">zomato</h1>
+        <ul class="nav-links">
+          <li><a href="#">Investor Relations</a></li>
+          <li><a href="#">Add Restaurant</a></li>
+          <li><a href="#">Log in</a></li>
+          <li><a href="#" class="signup">Sign up</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero-content container">
+        <p class="hero-tag">Discover the best food & drinks in your city</p>
+        <form class="search-bar" id="search-form">
+          <label class="location">📍 Bengaluru</label>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Search for restaurant, cuisine or dish"
+            aria-label="Search"
+          />
+          <button type="submit">Search</button>
+        </form>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <section class="collections">
+        <h2>Collections</h2>
+        <p>
+          Explore curated lists of top restaurants, cafes, pubs, and bars in
+          Bengaluru.
+        </p>
+        <div class="collection-grid">
+          <article class="collection-card">
+            <h3>Trending This Week</h3>
+            <p>28 places</p>
+          </article>
+          <article class="collection-card">
+            <h3>Best Rooftop Places</h3>
+            <p>17 places</p>
+          </article>
+          <article class="collection-card">
+            <h3>Newly Opened Spots</h3>
+            <p>12 places</p>
+          </article>
+          <article class="collection-card">
+            <h3>Great Cafes</h3>
+            <p>24 places</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="restaurants">
+        <div class="section-heading">
+          <h2>Order food online</h2>
+          <div class="filters" role="group" aria-label="Cuisine filters">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="north indian">North Indian</button>
+            <button class="filter" data-filter="italian">Italian</button>
+            <button class="filter" data-filter="chinese">Chinese</button>
+            <button class="filter" data-filter="desserts">Desserts</button>
+          </div>
+        </div>
+
+        <div class="restaurant-grid" id="restaurant-grid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <span>zomato clone © 2026</span>
+        <span>Built with HTML, CSS & JavaScript</span>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
